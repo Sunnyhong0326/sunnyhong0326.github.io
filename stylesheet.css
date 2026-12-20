@@ -145,10 +145,10 @@ h2 {
   margin-top: 1em;
 }
 
-.talk-preview img {
+.talk-preview video {
   display: block;
   width: 100%;
-  aspect-ratio: 1;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
 }
 
@@ -156,10 +156,6 @@ h2 {
   .publication {
     grid-template-columns: 1fr;
     gap: 10px;
-  }
-
-  .talk-preview img {
-    aspect-ratio: 16 / 9;
   }
 }
 
