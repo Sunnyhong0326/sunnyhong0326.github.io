@@ -109,6 +109,60 @@ h2 {
   font-size: 32px;
 }
 
+.publication {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 32px;
+  align-items: center;
+  margin: 0 16px 20px;
+  line-height: 1.25;
+}
+
+.publication p,
+.publication h3 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.publication h3 {
+  text-wrap: balance;
+}
+
+.paper-authors a,
+.paper-authors strong {
+  white-space: nowrap;
+}
+
+.paper-authors a:not(:hover):not(:focus) {
+  color: inherit;
+}
+
+.paper-links a {
+  white-space: nowrap;
+}
+
+.publication .paper-summary {
+  margin-top: 1em;
+}
+
+.talk-preview img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+@media (max-width: 600px) {
+  .publication {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .talk-preview img {
+    aspect-ratio: 16 / 9;
+  }
+}
+
 .one {
   width: 160px;
   height: 160px;
